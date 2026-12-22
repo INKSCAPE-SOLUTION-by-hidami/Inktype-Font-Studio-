@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<inkscape-extension xmlns="http://www.inkscape.org/namespace/inkscape/extension">
+  <name>Inktype Font Studio</name>
+  <id>org.inktype.fontstudio.v23</id>
+  <effect needs-live-preview="false">
+    <object-type>all</object-type>
+    <effects-menu>
+      <submenu name="Typography"/>
+    </effects-menu>
+  </effect>
+  <script>
+    <command location="inx" interpreter="python">inktype_font_studio.py</command>
+  </script>
+</inkscape-extension>
